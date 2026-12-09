@@ -49,7 +49,7 @@ export const Home = () => {
           <Org name="McMaster" logo="/assets/logos/mcmaster.png" href="https://future.mcmaster.ca/programs/computer-science/" />.
           Currently Technical Staff at{' '}
           <Org name="Backboard" logo="/assets/logos/backboard_io_logo.png" href="https://backboard.io" />, and an incoming
-          Quality Engineer at <Org name="TD" logo="/assets/logos/td.svg" />.
+          Growth Engineer at <Org name="Steel" logo="/assets/logos/steel.png" href="https://steel.dev" />.
         </p>
         <p>
           I&apos;ve taught CS106A at <Org name="Stanford" logo="/assets/logos/stanford.png" to="/blog/cip2025" />, won 6 hackathons,
