@@ -18,9 +18,10 @@ export const navLinks = [
 // `featured` = current/main roles; the rest are listed under "earlier".
 export const experience = [
   {
-    org: 'TD',
-    logo: '/assets/logos/td.svg',
-    role: 'Quality Engineer',
+    org: 'Steel',
+    logo: '/assets/logos/steel.png',
+    href: 'https://steel.dev',
+    role: 'Growth Engineer',
     when: 'Winter 2027',
     status: 'Incoming',
     featured: true,
