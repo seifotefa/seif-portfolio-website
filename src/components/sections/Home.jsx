@@ -54,8 +54,9 @@ export const Home = () => {
         <p>
           I&apos;m Seif, a growth engineer at <Org name="Steel" logo="/assets/logos/steel.png" href="https://steel.dev" />.
           <br />
-          I also contract for <Org name="CMCC Global" logo="/assets/logos/cmcc.png" href="https://www.cmcc.vc" /> and
-          study CS at{' '}
+          I also build special projects for{' '}
+          <Org name="CMCC Global" logo="/assets/logos/cmcc.png" href="https://www.cmcc.vc" /> as a part-time software
+          engineer, and study CS at{' '}
           <Org name="McMaster" logo="/assets/logos/mcmaster.png" href="https://future.mcmaster.ca/programs/computer-science/" />.
         </p>
         {!expanded && (
