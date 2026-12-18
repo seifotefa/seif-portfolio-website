@@ -161,6 +161,7 @@ b, strong { font-weight: 600; }
    Home
    --------------------------------------------------------- */
 .intro p { color: var(--ink); }
+.intro, .feed { text-transform: lowercase; }
 .previously { margin: 0 0 14px; }
 .previously summary {
   display: inline-flex; align-items: center; gap: 8px;
