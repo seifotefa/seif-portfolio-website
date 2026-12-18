@@ -26,6 +26,15 @@ export const experience = [
     featured: true,
   },
   {
+    org: 'CMCC Global',
+    logo: '/assets/logos/cmcc.png',
+    href: 'https://www.cmcc.vc',
+    role: 'Software Engineer',
+    detail: 'Contract, part-time. Special projects for the firm, varied in nature.',
+    when: 'Dec 2026 — Now',
+    featured: true,
+  },
+  {
     org: 'Backboard',
     logo: '/assets/logos/backboard_io_logo.png',
     href: 'https://backboard.io',
