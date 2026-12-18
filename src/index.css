@@ -19,7 +19,7 @@
   --serif: 'Cormorant Garamond', Georgia, serif;
   --mono: 'IBM Plex Mono', ui-monospace, 'SFMono-Regular', monospace;
 
-  --col: 600px;
+  --col: 620px;
 }
 
 /* ---------------------------------------------------------
@@ -196,7 +196,7 @@ b, strong { font-weight: 600; }
      [ full-width card ]
      [ half ][ half ]
    then "more work", "more projects", footer.
-   The grid is a little wider than the 600px text column.
+   The grid is a little wider than the 620px text column.
    --------------------------------------------------------- */
 .feed {
   position: relative;
