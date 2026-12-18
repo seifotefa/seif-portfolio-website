@@ -45,11 +45,11 @@ export const Home = () => {
       <section className="intro" aria-label="Introduction">
         <h1 className="page-title">Seif Otefa <span className="accent tagline">engineer and creator</span></h1>
         <p>
-          I&apos;m Seif, a third-year Computer Science student at{' '}
+          I&apos;m Seif, a growth intern at{' '}
+          <Org name="Steel" logo="/assets/logos/steel.png" href="https://steel.dev" />. Previously MTS at{' '}
+          <Org name="Backboard" logo="/assets/logos/backboard_io_logo.png" href="https://backboard.io" />, where I built
+          Backboard Studio and launched the ambassador program. I study Computer Science at{' '}
           <Org name="McMaster" logo="/assets/logos/mcmaster.png" href="https://future.mcmaster.ca/programs/computer-science/" />.
-          Currently Technical Staff at{' '}
-          <Org name="Backboard" logo="/assets/logos/backboard_io_logo.png" href="https://backboard.io" />, and an incoming
-          Growth Engineer at <Org name="Steel" logo="/assets/logos/steel.png" href="https://steel.dev" />.
         </p>
         <p>
           I&apos;ve taught CS106A at <Org name="Stanford" logo="/assets/logos/stanford.png" to="/blog/cip2025" />, won 6 hackathons,
