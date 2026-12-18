@@ -12,6 +12,7 @@ import { Phoenix } from './components/sections/blog/Phoenix';
 import { ResuMock } from './components/sections/blog/ResuMock';
 import { SparkAndPrepper } from './components/sections/blog/SparkAndPrepper';
 import { StartupLessons } from './components/sections/blog/StartupLessons';
+import { FreeWill } from './components/sections/blog/FreeWill';
 import { Links } from './components/sections/Links';
 import { Gallery } from './components/sections/Gallery';
 import { BackboardLogbook } from './components/sections/BackboardLogbook';
@@ -55,6 +56,7 @@ const App = () => (
         <Route path="/blog/resumock" element={<PostShell><ResuMock /></PostShell>} />
         <Route path="/blog/sparkandprepper" element={<PostShell><SparkAndPrepper /></PostShell>} />
         <Route path="/blog/startup-lessons" element={<PostShell><StartupLessons /></PostShell>} />
+        <Route path="/blog/free-will" element={<PostShell><FreeWill /></PostShell>} />
         <Route path="/blog/backboard" element={<PostShell><BackboardLogbook /></PostShell>} />
         <Route path="/blog/:slug" element={<PostShell><BlogPost /></PostShell>} />
         <Route path="/archive" element={<Gallery />} />

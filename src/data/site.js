@@ -5,7 +5,7 @@ export const socials = [
   { label: 'Email', href: 'mailto:seifotefa@gmail.com' },
   { label: 'LinkedIn', href: 'https://linkedin.com/in/seif-otefa' },
   { label: 'GitHub', href: 'https://github.com/seifotefa' },
-  { label: 'X', href: 'https://x.com/0xseifo' },
+  { label: 'X', href: 'https://x.com/seifos' },
   { label: 'Instagram', href: 'https://www.instagram.com/seifoai/' },
 ]
 
@@ -166,6 +166,14 @@ export const writing = [
 
 // Every write-up, shown on /blog and in the archive's writing tab. `archived` posts are muted on /blog.
 export const blogPosts = [
+  {
+    title: "what if free will is just bad optimization?",
+    date: "2026-10-21",
+    displayDate: "fall '26",
+    summary: "a 150-year-old objection to the perfect life: dostoevsky's underground man and the fully optimized, AI-run life.",
+    category: "writing",
+    link: "/blog/free-will",
+  },
   {
     title: "my summer at backboard",
     date: "2026-08-06",

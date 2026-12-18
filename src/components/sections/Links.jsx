@@ -76,7 +76,7 @@ export const Links = () => {
             GitHub
           </a>
           <a
-            href="https://x.com/0xseifo"
+            href="https://x.com/seifos"
             target="_blank"
             rel="noopener noreferrer"
             className={LINK_BUTTON_CLASS}
