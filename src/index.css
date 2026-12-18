@@ -162,11 +162,9 @@ b, strong { font-weight: 600; }
    --------------------------------------------------------- */
 .intro p { color: var(--ink); }
 .intro, .feed { text-transform: lowercase; }
-.read-more { margin: 0 0 16px; }
-.read-more summary { display: inline; cursor: pointer; list-style: none; color: var(--ink); text-decoration: underline; text-underline-offset: 3px; }
-.read-more summary::-webkit-details-marker { display: none; }
-.read-more summary:focus-visible { outline: 1px dotted var(--muted); outline-offset: 3px; }
-.read-more[open] summary { display: none; }
+.read-toggle { padding: 0; border: 0; background: none; font: inherit; color: var(--ink); cursor: pointer; text-decoration: underline; text-decoration-color: var(--rule); text-underline-offset: 3px; text-transform: inherit; }
+.read-toggle:hover { text-decoration-color: var(--ink); }
+.read-toggle:focus-visible { outline: 1px dotted var(--muted); outline-offset: 3px; }
 .read-more p:first-of-type { margin-top: 0; }
 
 .photo { margin: 28px 0 0; }

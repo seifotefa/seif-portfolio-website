@@ -45,6 +45,7 @@ function Card({ e }) {
 
 export const Home = () => {
   const active = useActiveCard()
+  const [expanded, setExpanded] = useState(false)
 
   return (
     <>
@@ -57,8 +58,10 @@ export const Home = () => {
           Backboard Studio and launched the ambassador program. I study Computer Science at{' '}
           <Org name="McMaster" logo="/assets/logos/mcmaster.png" href="https://future.mcmaster.ca/programs/computer-science/" />.
         </p>
-        <details className="read-more">
-          <summary>read more</summary>
+        {!expanded && (
+          <p><button type="button" className="read-toggle" aria-expanded="false" onClick={() => setExpanded(true)}>read more</button></p>
+        )}
+        {expanded && <div className="read-more">
           <p>
             I&apos;ve taught CS106A at <Org name="Stanford" logo="/assets/logos/stanford.png" to="/blog/cip2025" />, won 6 hackathons,
             and built projects including <a href="https://gta-the-6.onrender.com/" {...ext}>GTA: THE 6</a>,{' '}
@@ -84,7 +87,8 @@ export const Home = () => {
               </span>
             ))}
           </p>
-        </details>
+          <p><button type="button" className="read-toggle" aria-expanded="true" onClick={() => setExpanded(false)}>read less</button></p>
+        </div>}
 
         <p>
           You can reach me on <SocialLink label="X" />, <SocialLink label="GitHub" />, <SocialLink label="LinkedIn" />,
