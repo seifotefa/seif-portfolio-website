@@ -1,6 +1,6 @@
 import { useEffect, useState } from 'react'
 import { Link } from 'react-router-dom'
-import { socials, entries, moreLinks, previousWork } from '../../data/site'
+import { socials, entries, previousWork } from '../../data/site'
 import { Org } from '../SiteChrome'
 
 const ext = { target: '_blank', rel: 'noreferrer' }
@@ -52,10 +52,8 @@ export const Home = () => {
       <section className="intro" aria-label="Introduction">
         <h1 className="page-title">Seif Otefa <span className="accent tagline">engineer and creator</span></h1>
         <p>
-          I&apos;m Seif, a growth engineer at{' '}
-          <Org name="Steel" logo="/assets/logos/steel.png" href="https://steel.dev" />. Previously MTS at{' '}
-          <Org name="Backboard" logo="/assets/logos/backboard_io_logo.png" href="https://backboard.io" />, where I built
-          Backboard Studio and launched the ambassador program. I study Computer Science at{' '}
+          I&apos;m Seif, a growth engineer at <Org name="Steel" logo="/assets/logos/steel.png" href="https://steel.dev" />.
+          I study Computer Science at{' '}
           <Org name="McMaster" logo="/assets/logos/mcmaster.png" href="https://future.mcmaster.ca/programs/computer-science/" />.
         </p>
         {!expanded && (
@@ -63,29 +61,27 @@ export const Home = () => {
         )}
         {expanded && <div className="read-more">
           <p>
-            I&apos;ve taught CS106A at <Org name="Stanford" logo="/assets/logos/stanford.png" to="/blog/cip2025" />, won 6 hackathons,
-            and built projects including <a href="https://gta-the-6.onrender.com/" {...ext}>GTA: THE 6</a>,{' '}
-            <a href="https://github.com/seifotefa/deltahacks-12" {...ext}>Frontline</a> and{' '}
-            <a href="https://www.notipply.com/" {...ext}>Notipply</a>. Outside engineering, I write about technology,
-            startups and culture, and create <a href="https://www.instagram.com/seifoai/" {...ext}>AI-focused content</a>.
-          </p>
-          <p>
-            Previously, I worked at{' '}
+            Previously, I was a member of technical staff at{' '}
+            <Org name="Backboard" logo="/assets/logos/backboard_io_logo.png" to="/blog/backboard" />, where I built Backboard
+            Studio and launched the ambassador program. Before that, I was{' '}
             {previousWork.map((w, i) => (
               <span key={w.name}>
-                <Org name={w.name} logo={w.logo} to={w.to} /> as {w.role}
+                {w.role} at <Org name={w.name} logo={w.logo} to={w.to} />
                 {i < previousWork.length - 2 ? ', ' : i === previousWork.length - 2 ? ', and ' : '.'}
               </span>
             ))}
           </p>
           <p>
-            I&apos;ve also built{' '}
-            {moreLinks.map((l, i) => (
-              <span key={l.name}>
-                {l.to ? <Link to={l.to}>{l.name}</Link> : <a href={l.href} {...ext}>{l.name}</a>}
-                {i < moreLinks.length - 2 ? ', ' : i === moreLinks.length - 2 ? ' and ' : '.'}
-              </span>
-            ))}
+            I&apos;ve built projects like <Link to="/blog/frontline">Frontline</Link>,{' '}
+            <a href="https://gta-the-6.onrender.com/" {...ext}>GTA: THE 6</a>,{' '}
+            <a href="https://www.notipply.com/" {...ext}>Notipply</a>,{' '}
+            <a href="https://notchii.xyz" {...ext}>Notchii</a> and{' '}
+            <a href="https://usejinsa.co" {...ext}>Jinsa</a>, and won 6 hackathons along the way.
+          </p>
+          <p>
+            I&apos;ve also taught CS106A at <Org name="Stanford" logo="/assets/logos/stanford.png" to="/blog/cip2025" />.
+            Outside engineering, I <Link to="/archive">write</Link> about technology, startups and culture, and create{' '}
+            <a href="https://www.instagram.com/seifoai/" {...ext}>AI-focused content</a>.
           </p>
           <p><button type="button" className="read-toggle" aria-expanded="true" onClick={() => setExpanded(false)}>read less</button></p>
         </div>}

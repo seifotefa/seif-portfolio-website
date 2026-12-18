@@ -308,14 +308,3 @@ export const previousWork = [
   { name: 'Ludera', role: 'a software engineer intern', logo: '/assets/logos/luderalearning_logo.png' },
   { name: 'Obotz Robotics', role: 'a robotics instructor', logo: '/assets/logos/obotz.png' },
 ]
-
-// Projects without a write-up (or with one still being rewritten): plain links under the feed.
-export const moreLinks = [
-  { name: 'Notchii', href: 'https://notchii.xyz' },
-  { name: 'alsatlas', href: 'https://github.com/seifotefa/alsatlas' },
-  { name: 'Bountic', href: 'https://github.com/Youseph-Elkhouly/Bountic' },
-  { name: 'Jinsa', href: 'https://usejinsa.co' },
-  { name: 'ResuMock', to: '/blog/resumock' },
-  { name: 'Spark and Prepper', to: '/blog/sparkandprepper' },
-  { name: 'McMaster Webring', href: 'https://www.mcmasterwebring.xyz/' },
-]
