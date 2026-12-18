@@ -21,6 +21,12 @@ function useActiveCard() {
   return active
 }
 
+// Inline social link by its label in `socials` (email opens in the mail app, the rest in a new tab).
+function SocialLink({ label }) {
+  const s = socials.find((x) => x.label === label)
+  return <a href={s.href} {...(s.href.startsWith('mailto:') ? {} : ext)}>{label}</a>
+}
+
 function Card({ e }) {
   return (
     <article id={slug(e.title)} className={`card card-${e.layout || 'half'}`}>
@@ -51,47 +57,39 @@ export const Home = () => {
           Backboard Studio and launched the ambassador program. I study Computer Science at{' '}
           <Org name="McMaster" logo="/assets/logos/mcmaster.png" href="https://future.mcmaster.ca/programs/computer-science/" />.
         </p>
-        <p>
-          I&apos;ve taught CS106A at <Org name="Stanford" logo="/assets/logos/stanford.png" to="/blog/cip2025" />, won 6 hackathons,
-          and built projects including <a href="https://gta-the-6.onrender.com/" {...ext}>GTA: THE 6</a>,{' '}
-          <a href="https://github.com/seifotefa/deltahacks-12" {...ext}>Frontline</a> and{' '}
-          <a href="https://www.notipply.com/" {...ext}>Notipply</a>.
-        </p>
-        <p>
-          Outside engineering, I write about technology, startups and culture, and create{' '}
-          <a href="https://www.instagram.com/seifoai/" {...ext}>AI-focused content</a>.
-        </p>
-        <details className="previously">
-          <summary>previously</summary>
-          <div className="previously-body">
-            <p>
-              Previously, I worked at{' '}
-              {previousWork.map((w, i) => (
-                <span key={w.name}>
-                  <Org name={w.name} logo={w.logo} to={w.to} /> as {w.role}
-                  {i < previousWork.length - 2 ? ', ' : i === previousWork.length - 2 ? ', and ' : '.'}
-                </span>
-              ))}
-            </p>
-            <p>
-              I&apos;ve also built{' '}
-              {moreLinks.map((l, i) => (
-                <span key={l.name}>
-                  {l.to ? <Link to={l.to}>{l.name}</Link> : <a href={l.href} {...ext}>{l.name}</a>}
-                  {i < moreLinks.length - 2 ? ', ' : i === moreLinks.length - 2 ? ' and ' : '.'}
-                </span>
-              ))}
-            </p>
-          </div>
+        <details className="read-more">
+          <summary>read more</summary>
+          <p>
+            I&apos;ve taught CS106A at <Org name="Stanford" logo="/assets/logos/stanford.png" to="/blog/cip2025" />, won 6 hackathons,
+            and built projects including <a href="https://gta-the-6.onrender.com/" {...ext}>GTA: THE 6</a>,{' '}
+            <a href="https://github.com/seifotefa/deltahacks-12" {...ext}>Frontline</a> and{' '}
+            <a href="https://www.notipply.com/" {...ext}>Notipply</a>. Outside engineering, I write about technology,
+            startups and culture, and create <a href="https://www.instagram.com/seifoai/" {...ext}>AI-focused content</a>.
+          </p>
+          <p>
+            Previously, I worked at{' '}
+            {previousWork.map((w, i) => (
+              <span key={w.name}>
+                <Org name={w.name} logo={w.logo} to={w.to} /> as {w.role}
+                {i < previousWork.length - 2 ? ', ' : i === previousWork.length - 2 ? ', and ' : '.'}
+              </span>
+            ))}
+          </p>
+          <p>
+            I&apos;ve also built{' '}
+            {moreLinks.map((l, i) => (
+              <span key={l.name}>
+                {l.to ? <Link to={l.to}>{l.name}</Link> : <a href={l.href} {...ext}>{l.name}</a>}
+                {i < moreLinks.length - 2 ? ', ' : i === moreLinks.length - 2 ? ' and ' : '.'}
+              </span>
+            ))}
+          </p>
         </details>
 
-        <ul className="socials">
-          {socials.map((s) => (
-            <li key={s.label}>
-              <a href={s.href} {...(s.href.startsWith('mailto:') ? {} : ext)}>{s.label}</a>
-            </li>
-          ))}
-        </ul>
+        <p>
+          You can reach me on <SocialLink label="X" />, <SocialLink label="GitHub" />, <SocialLink label="LinkedIn" />,
+          or <SocialLink label="Email" />. Also, check out my <SocialLink label="Instagram" />!
+        </p>
 
         <figure className="photo">
           <img src="/assets/toronto-dither.png" alt="Toronto street with the CN Tower in the distance" width="320" height="165" />
