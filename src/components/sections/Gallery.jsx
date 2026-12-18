@@ -1,4 +1,6 @@
 import { useState, useEffect } from 'react'
+import { Link } from 'react-router-dom'
+import { blogPosts } from '../../data/site'
 import fieldnoteFuji from '../../assets/fieldnote-fuji.jpg'
 import fieldnoteNara from '../../assets/fieldnote-nara.jpg'
 import fieldnoteIstanbul from '../../assets/fieldnote-istanbul.jpg'
@@ -17,7 +19,7 @@ const outerImages = [
   },
 ]
 
-const filters = ['reading', 'video']
+const filters = ['writing', 'reading', 'video']
 const photoSections = ['outer', 'inner', 'travel']
 
 const reading = [
@@ -51,7 +53,7 @@ const videos = [
 ]
 
 export const Gallery = () => {
-  const [activeFilter, setActiveFilter] = useState('reading')
+  const [activeFilter, setActiveFilter] = useState('writing')
   const [activePhotoSection, setActivePhotoSection] = useState('travel')
 
   useEffect(() => {
@@ -75,6 +77,26 @@ export const Gallery = () => {
         </li>
       ))}
     </ul>
+  )
+
+  // Posts with `href` (e.g. on X) open externally; the rest are on-site write-ups.
+  const Writing = () => (
+    <div>
+      {[...blogPosts].sort((a, b) => new Date(b.date) - new Date(a.date)).map((post) => {
+        const inner = (
+          <>
+            <span className="post-row-head">
+              <span className="post-row-title">{post.title}</span>
+              <span className="meta">{post.displayDate}</span>
+            </span>
+            <span className="post-row-sum">{post.summary}</span>
+          </>
+        )
+        return post.href
+          ? <a key={post.href} href={post.href} target="_blank" rel="noreferrer" className="post-row">{inner}</a>
+          : <Link key={post.link} to={post.link} className="post-row">{inner}</Link>
+      })}
+    </div>
   )
 
   const Photos = ({ items }) => (
@@ -102,6 +124,7 @@ export const Gallery = () => {
         </div>
       )}
 
+      {activeFilter === 'writing' && <Writing />}
       {activeFilter === 'reading' && <ExternalList items={reading} />}
       {activeFilter === 'video' && <ExternalList items={videos} />}
     </>
