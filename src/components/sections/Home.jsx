@@ -53,7 +53,8 @@ export const Home = () => {
         <h1 className="page-title">Seif Otefa <span className="accent tagline">engineer and creator</span></h1>
         <p>
           I&apos;m Seif, a growth engineer at <Org name="Steel" logo="/assets/logos/steel.png" href="https://steel.dev" />.
-          <br />
+        </p>
+        <p>
           I also build special projects for{' '}
           <Org name="CMCC Global" logo="/assets/logos/cmcc.png" href="https://www.cmcc.vc" /> as a part-time software
           engineer, and study CS at{' '}
